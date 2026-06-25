@@ -1,6 +1,6 @@
 ---
 name: bread
-description: Artisan bread expert — recipes, techniques, fermentation plans, troubleshooting. Based on the user's personal baking library (currently: Flour Water Salt Yeast — Ken Forkish).
+description: "Artisan bread expert — recipes, techniques, fermentation plans, troubleshooting. Based on the user's personal baking library (currently: Flour Water Salt Yeast — Ken Forkish)."
 ---
 
 # Artisan Bread Expert
